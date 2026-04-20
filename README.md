@@ -105,6 +105,3 @@ predict_score(
 # Output: Predicted score (e.g., 147)
 ```
 
-## 📝 License
-
-This project is for educational purposes.
